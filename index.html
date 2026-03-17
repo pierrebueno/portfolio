@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jay M'Bulma's personnal website</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Gabarito:wght@400..900&family=Slackside+One&display=swap" rel="stylesheet">
+  
+    <link rel="stylesheet" href="./style/bulma-custom.css">
+    <link rel="stylesheet" href="./style/fonts.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbar-main">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="navbar-main" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html#bio">
+                    Bio
+                </a>
+
+                <a class="navbar-item" href="index.html#competences">
+                    Compétences
+                </a>
+
+                <a class="navbar-item" href="index.html#projets">
+                    Projets
+                </a>
+            </div>
+
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button
+                                is-primary
+                                is-outlined
+                                is-rounded" href="./media/pdf/cv.pdf" target="_blank">
+
+                            <span>CV</span>
+                            <span class="icon">
+                                <i class="fas fa-download"></i>
+                            </span>
+                        </a>
+
+                        <a class="button
+                                is-primary
+                                is-outlined
+                                is-rounded" href="#contacts">
+
+                            <span>contact</span>
+                            <span class="icon">
+                                <i class="fas fa-paper-plane"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <a id="header"></a>
+        <section id="hero" class="section">
+
+            <div class="columns">
+
+                <div class="column
+                            is-hidden-tablet">
+                    <div class="box 
+                                has-background-primary 
+                                is-shadowless
+                                p-0">
+                        <figure class="image is-2by1">
+                            <img src="./media/images/illu-mobile.png" />
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="column 
+                            has-text-right 
+                            is-flex 
+                            is-flex-direction-column
+                            is-justify-content-end">
+                    <h2 class="title
+                                has-text-primary
+                                slackside-one-regular">
+                        Bienvenue !
+                    </h2>
+                    <h3 class="subtitle 
+                                is-4 
+                                mb-0 
+                                has-text-primary
+                                barlow-bold">LOREM IPSUM DOLOR SIT AMET, CONSECTETUR </h3>
+                    <p class="subtitle 
+                            is-4 
+                            mb-4
+                            barlow-semibold">Lorem ipsum dolor sit amet</p>
+
+                    <p class="barlow-regular
+                                is-size-5">
+                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque quis quam consectetur
+                        tristique. Maecenas luctus magna quis massa consequat molestie. Praesent molestie efficitur
+                        nisi, sed eleifend massa porta in. </p>
+
+                    <div class="mt-4 mb-2">
+                        <a class="button 
+                                is-primary
+                                is-outlined 
+                                is-small
+                                is-rounded" href="#projets">
+                            <span>Projets</span>
+                            <span class="icon">
+                                <i class="fas fa-circle-play"></i>
+                            </span>
+                        </a>
+                        <a class="button 
+                                is-primary 
+                                is-outlined 
+                                is-small
+                                is-rounded" href="#contacts">
+                            <span>contacts</span>
+                            <span class="icon">
+                                <i class="fas fa-paper-plane"></i>
+                            </span>
+                        </a>
+                        <a class="button 
+                                is-primary 
+                                is-outlined 
+                                is-small
+                                is-rounded" href="./media/pdf/cv.pdf" target="_blank">
+                            <span>CV</span>
+                            <span class="icon">
+                                <i class="fas fa-download"></i>
+                            </span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="column 
+                            is-three-fifths
+                            is-hidden-mobile">
+                    <div class="box 
+                                has-background-primary 
+                                is-shadowless
+                                p-0">
+                        <figure class="image">
+                            <img src="./media/images/illu.png" />
+                        </figure>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <a id="bio"></a>
+        <section class="section">
+            <h2 class="title has-decoration has-text-right">BIO</h2>
+            <div id="bio"
+                class="columns
+                    px-6
+                    is-6
+                    my-6
+                    has-text-primary">
+                <div class="column">
+                    <p class="content">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque <a href="">quis quam consectetur tristique</a>. Maecenas luctus magna quis massa consequat molestie.
+                    </p>
+                </div>
+                <div class="column">
+                    <!-- push downwards the middle column only in width > tablet-->
+                    <p class="mt-6 is-hidden-mobile ">
+                    </p>
+                    <p class="content">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque quis quam consectetur tristique. Maecenas luctus magna quis massa consequat molestie.
+                    </p>
+                </div>
+                <div class="column">
+                    <p class="content">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. <a href="">Sed ut neque</a> quis quam consectetur tristique. Maecenas luctus magna quis massa consequat molestie.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <a id="competences"></a>
+        <section class="section py-0">
+            <h2 class="title has-decoration">COMPÉTENCES</h2>
+
+            <div class="fixed-grid 
+                        my-6
+                        py-6
+                        has-2-cols-tablet
+                        has-4-cols-desktop">
+                <div class="grid" id="skills">
+
+                    <div class="cell">
+                        <div class="box">
+                            <h5 class="subtitle is-size-4 mb-0">Lorem ipsum</h5>
+                            <hr class="my-3">
+                            <div class="tags are-small">
+                                <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                                <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                            </div>
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos magnam quos labore
+                            </p>
+                            <hr class="is-small">
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos magnam quos
+                                labore, impedit cumque,
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="cell">
+                        <div class="box">
+                            <h5 class="subtitle is-size-4 mb-0">Lorem ipsum</h5>
+                            <hr class="my-3">
+                            <div class="tags are-small">
+                                <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                                <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                            </div>
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet. Dignissimos magnam quos labore
+                            </p>
+                            <hr class="is-small">
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                                labore, impedit cumque,
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="cell">
+                        <div class="box">
+                            <h5 class="subtitle is-size-4 mb-0">Lorem ipsum</h5>
+                            <hr class="my-3">
+                            <div class="tags are-small">
+                                <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                                <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                            </div>
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos magnam quos labore
+                            </p>
+                            <hr class="is-small">
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet consectetur, dolor sit amet consectetur adipisicing elit. Distinctio quia temporibus mollitia  sint quo nemo? Eveniet, cupiditate. Dignissimos magnam quos
+                                labore, impedit cumque,
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="cell">
+                        <div class="box">
+                            <h5 class="subtitle is-size-4 mb-0">Lorem ipsum</h5>
+                            <hr class="my-3">
+                            <div class="tags are-small">
+                                <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                                <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                            </div>
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos magnam quos labore
+                            </p>
+                            <hr class="is-small">
+                            <p class="is-size-6">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos magnam quos
+                                labore, impedit cumque,
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <a id="projets"></a>
+        <section class="section">
+
+            <h2 class="title has-decoration has-text-right">PROJETS</h2>
+
+            <div class="fixed-grid 
+                        py-6
+                        has-2-cols-mobile
+                        has-4-cols-tablet"
+                id = "projects">
+                <div class="grid">
+
+                    <div class="cell">
+                        <div class="is-size-1 barlow-bold has-text-primary">01</div>
+                        <h4 class="title is-size-4 has-text-primary barlow-semibold">LOREM IPSUM DOLOR</h4>
+                        <h5 class="subtitle mb-3">Lorem ipsum dolor</h5>
+
+                        <div class="tags are-small mb-3">
+                            <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                            <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                        </div>
+
+                        <p class="is-size-6 ">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque quis quam consectetur
+                            tristique. Maecenas luctus magna quis massa consequat molestie.
+                        </p>
+
+                        <figure class="image is-3by2 my-4">
+                            <img src="./media/images/project.jpg">
+                        </figure>
+                    </div>
+
+                    <div class="cell">
+                        <figure class="image is-3by2 my-4 is-hidden-mobile">
+                            <img src="./media/images/project.jpg">
+                        </figure>
+
+                        <div class="is-size-1 barlow-bold has-text-primary">02</div>
+                        <h4 class="title is-size-4 has-text-primary barlow-semibold">LOREM IPSUM DOLOR</h4>
+                        <h5 class="subtitle mb-3">Lorem ipsum dolor</h5>
+
+                        <div class="tags are-small mb-3">
+                            <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                            <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                        </div>
+
+                        <p class="is-size-6">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque quis quam consectetur
+                            tristique. Maecenas luctus magna quis massa consequat molestie.
+                        </p>
+
+                        <figure class="image is-3by2 my-4 is-hidden-tablet">
+                            <img src="./media/images/project.jpg">
+                        </figure>
+
+                    </div>
+
+
+                    <div class="cell">
+                        <div class="is-size-1 barlow-bold has-text-primary">03</div>
+                        <h4 class="title is-size-4 has-text-primary barlow-semibold">LOREM IPSUM DOLOR</h4>
+                        <h5 class="subtitle mb-3">Lorem ipsum dolor</h5>
+
+                        <div class="tags are-small mb-3">
+                            <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                            <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                        </div>
+
+                        <p class="is-size-6">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque quis quam consectetur
+                            tristique. Maecenas luctus magna quis massa consequat molestie.
+                        </p>
+
+                        <figure class="image is-3by2 my-4">
+                            <img src="./media/images/project.jpg">
+                        </figure>
+
+                    </div>
+
+                    <div class="cell">
+                        <figure class="image is-3by2 my-4 is-hidden-mobile">
+                            <img src="./media/images/project.jpg">
+                        </figure>
+
+                        <div class="is-size-1 barlow-bold has-text-primary">04</div>
+                        <h4 class="title is-size-4 has-text-primary barlow-semibold">LOREM IPSUM DOLOR</h4>
+                        <h5 class="subtitle mb-3">Lorem ipsum dolor</h5>
+
+                        <div class="tags are-small mb-3">
+                            <span class="tag is-rounded has-background-primary has-text-white">Lorem</span>
+                            <span class="tag is-rounded has-background-primary has-text-white">Ipsum</span>
+                        </div>
+
+                        <p class="is-size-6">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque quis quam consectetur
+                            tristique. Maecenas luctus magna quis massa consequat molestie.
+                        </p>
+
+                        <figure class="image is-3by2 my-4 is-hidden-tablet">
+                            <img src="./media/images/project.jpg">
+                        </figure>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <a id="contacts"></a>
+        <section class="section">
+
+            <h2 class="title has-decoration">CONTACTS</h2>
+
+            <div class="columns mt-6">
+                <div class="column is-half content">
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut neque quis quam consectetur
+                        tristique.
+                    </p>
+                </div>
+            </div>
+
+            <!-- ICONS -->
+
+            <div class="fixed-grid
+                        has-1-cols-mobile
+                        has-4-cols-tablet
+                        mt-6
+                        mx-4
+                        has-text-centered">
+                <div class="grid 
+                            is-gap-4">
+                    <div class="cell">
+                        <a href="https://youtube.com " class="has-text-primary
+                                    is-flex
+                                    is-flex-direction-column
+                                    is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-4x fa-youtube-square "></i>
+                            </span>
+                            <span class="mt-3">@Lorem</span>
+                        </a>
+
+                    </div>
+                    <div class="cell">
+                        <a href="https://instagram.com" class="has-text-primary
+                                    is-flex
+                                    is-flex-direction-column
+                                    is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-4x fa-instagram"></i>
+                            </span>
+                            <span class="mt-3">@Lorem</span>
+                        </a>
+                    </div>
+                    <div class="cell">
+                        <a href="https://github.com" class="has-text-primary
+                                    is-flex
+                                    is-flex-direction-column
+                                    is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-4x fa-github"></i>
+                            </span>
+                            <span class="mt-3">@Lorem</span>
+                        </a>
+                    </div>
+                    <div class="cell">
+                        <a href="https://linkedin.com" class="has-text-primary
+                                is-flex
+                                is-flex-direction-column
+                                is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-4x fa-linkedin"></i>
+                            </span>
+                            <span class="mt-3">@Lorem</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+    </div>
+
+    <footer class="footer mt-6 has-background-primary">
+        <div class="columns">
+
+            <div class="column">
+            </div>
+            <div class="column">
+                <nav class="is-flex is-justify-content-center content">
+                    <a class="navbar-item has-text-white" href="index.html#bio">
+                        Bio
+                    </a>
+
+                    <a class="navbar-item has-text-white" href="index.html#competences">
+                        Compétences
+                    </a>
+
+                    <a class="navbar-item has-text-white" href="index.html#projets">
+                        Projets
+                    </a>
+
+                    <a class="navbar-item has-text-white" href="index.html#contacts">
+                        Contacts
+                    </a>
+                </nav>
+
+                <p class="is-size-7 
+                            has-text-centered 
+                            has-text-white 
+                            mb-6">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid, officia aspernatur sint quia ab
+                    iure facilis soluta animi
+                </p>
+
+
+                <div class="columns mx-6 is-gapless">
+                    <div class="column">
+                        <a href="https://youtube.com" class="has-text-white
+                                    is-flex 
+                                    is-justify-content-center 
+                                    is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-2x fa-youtube-square "></i>
+                            </span>
+
+                            <p class>@lorem</p>
+                        </a>
+
+                        <a href="https://instagram.com" class="has-text-white
+                                    is-flex 
+                                    is-justify-content-center
+                                    is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-2x fa-instagram"></i>
+                            </span>
+
+                            <p class>@lorem</p>
+                        </a>
+                    </div>
+
+                    <div class="column">
+                        <a href="https://github.com" class="has-text-white
+                                    is-flex 
+                                    is-justify-content-center
+                                    is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-2x fa-github"></i>
+                            </span>
+
+                            <p class>@lorem</p>
+                        </a>
+
+                        <a href="https://linkedin.com" class="has-text-white
+                                    is-flex
+                                    is-justify-content-center
+                                    is-align-items-center">
+                            <span class="icon is-large">
+                                <i class="fa-brands fa-2x fa-linkedin"></i>
+                            </span>
+
+                            <p class>@lorem</p>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="column"></div>
+
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Get all "navbar-burger" elements
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+            // Add a click event on each of them
+            $navbarBurgers.forEach(el => {
+                el.addEventListener('click', () => {
+
+                    // Get the target from the "data-target" attribute
+                    const target = el.dataset.target;
+                    const $target = document.getElementById(target);
+
+                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                    el.classList.toggle('is-active');
+                    $target.classList.toggle('is-active');
+
+                });
+            });
+
+        });
+    </script>
+</body>
+
+
+</html>

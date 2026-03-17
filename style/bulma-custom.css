@@ -1,0 +1,194 @@
+:root{
+    --bulma-primary-h: 220;
+    --bulma-primary-s: 100%;
+    --bulma-primary-l: 50%;
+
+    --bckg-color : #FFFCF6;
+
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: var(--bckg-color);
+}
+
+/* NAV */
+.navbar{
+    padding: 24px;
+}
+
+.navbar, .navbar-menu{
+    background-color: var(--bckg-color);
+}
+
+.navbar-menu.is-active{
+    box-shadow: 0 0.75em 1em hsla(221,14%,4%,.05);
+}
+
+
+@media screen and (width < 1024px){
+    .navbar{
+        padding : 0
+    }
+}
+
+.is-active .navbar-start .navbar-item::before {
+    display: none;
+}
+
+.navbar-start .navbar-item::before{
+    content: '';
+    display: block;
+    width: 16px;
+    height: 16px;
+    border-radius: 100%;
+    border: 1px solid hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+    transition: all 0.5s;
+}
+
+.navbar-start  .navbar-item:hover{
+    background-color: transparent;
+    color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+}
+
+.navbar-start  .navbar-item:hover::before{
+    background-color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+}
+
+
+/* HERO */
+@media screen and (769px < width < 1024px){
+    #hero .title{
+        font-size: 3.5rem !important;
+    }
+}
+  
+
+@media screen and ((1024px < width < 1216px) or (width < 769px)){
+    #hero .title{
+        font-size: 4rem !important;
+    }
+}
+
+@media screen and (width > 1216px){
+    #hero .title{
+        font-size: 5rem !important;
+    }
+}
+
+
+/* BUTTONS */
+
+.button:hover{
+    background-color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+    color: white;
+}
+
+
+/* LINKS */
+
+.content a{
+    font-weight: 600;
+}
+.content a:hover{
+    text-decoration: underline;
+}
+
+/* TITLES */
+
+
+.title.has-decoration{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 3rem;
+    font-weight: 600;
+    color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+}
+
+.title.has-text-right.has-decoration::before{
+    content: '';
+    display: block;
+    height: 3px;
+    background-color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+    flex-grow: 1;
+}
+
+.title:not(.has-text-right).has-decoration::after{
+    content: '';
+    display: block;
+    height: 3px;
+    background-color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+    flex-grow: 1;
+}
+
+/* BIO */
+
+
+@media screen and (width >= 769px){
+    #bio .content{
+        border-left: 3px solid hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+        padding: 0 1rem;
+    }
+}
+
+@media screen and (width < 769px){
+    #bio .column{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #bio .column:not(:last-child)::after{
+        content : '';
+        display: block;
+        width: 60%;
+        margin-top: 2rem;
+        align-self: center;
+        border-bottom: 1px solid hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+    }
+}
+
+/* SKILLS */
+
+#skills .box{
+    box-shadow:none;
+    background-color: transparent;
+    border: 1px solid hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l));
+    color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l)) !important;
+}
+
+#skills .cell{
+    display: flex;
+}
+
+#skills .subtitle{
+    color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l)) !important;   
+
+}
+
+#skills hr{
+    background-color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), var(--bulma-primary-l)) !important;   
+    height: 1px;
+}
+
+#skills hr.is-small{
+    width: 20%;
+}
+
+
+/* PROJECTS */
+
+#projects .image::before{
+    display: block;
+    content: '';
+    background-color: hsl(var(--bulma-primary-h), var(--bulma-primary-s), 70%);
+    height: 100%;
+    width: 100%;
+    z-index: 99;
+    position: relative;
+    mix-blend-mode: color-dodge;
+}
